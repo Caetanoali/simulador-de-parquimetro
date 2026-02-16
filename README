@@ -1,0 +1,15 @@
+Simulador de Parquímetro
+
+Projeto desenvolvido para simular o funcionamento de um parquímetro, calculando o tempo de permanência e o troco com base no valor inserido pelo usuário.
+
+Funcionalidades
+* **Cálculo de Tempo**: Define o tempo de permanência (30, 60 ou 120 min) conforme o valor depositado.
+* **Cálculo de Troco**: Retorna automaticamente o valor excedente ao usuário.
+* **Validação**: Exibe mensagem de "Valor Insuficiente" caso o depósito seja menor que o mínimo permitido.
+
+Tecnologias Utilizadas
+* **HTML5**: Estruturação dos elementos da interface.
+* **CSS3**: Estilização e layout responsivo.
+* **JavaScript (ES6)**: Lógica de programação orientada a objetos (Classes).
+
+Desenvolvido por Caetanoali para o Projeto do Curso Front End da EBAC.
